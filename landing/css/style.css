@@ -1,0 +1,77 @@
+@import url("contents/container.css");
+@import url("contents/banner.css");
+@import url("contents/button.css");
+@import url("contents/avatar.css");
+@import url("contents/card.css");
+
+body {
+  background-color: rgb(245, 239, 227);
+  color: rgb(60, 50, 40);
+  font-family: serif;
+  font-size: 17px;
+  font-weight: lighter;
+  margin: 0px;
+}
+
+h1, h2, h3 {
+  font-family: sans-serif;
+}
+
+h1 {
+  color: rgb(120, 70, 15);
+  font-size: 42px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+h2 {
+  color: rgb(120, 70, 15);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+h3 {
+  color: rgb(40, 40, 40);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+p {
+  margin-bottom: 30px;
+}
+
+a {
+  font-family: sans-serif;
+  text-decoration: none;
+  color: rgb(120, 70, 15);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+a:hover {
+  color: rgb(70, 40, 10);
+}
+
+.card-white {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  margin: 30px 0px;
+  text-align: center;
+}
+
+.card-intro {
+  background-color: rgb(255, 252, 246);
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  margin: 40px 0px;
+  text-align: center;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
